@@ -47,6 +47,7 @@ but not executed.
 # from a checkout of this repo
 npm install        # installs dependencies and builds the project
 npm link           # puts `xmd` on your PATH
+```
 
 ## The `.xmd` document
 
