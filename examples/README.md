@@ -1,10 +1,17 @@
 # Examples
 
-```bash
-xmd render basics.xmd                  # markdown, divs/columns/callouts, raw html
-xmd render computation.xmd --run       # python cells: build/echo/eval + inline
-cd custom-handler && xmd render doc.xmd # a custom {badge} handler via xmd.config.ts
-```
+Install the engine from the repo root first (`npm install`), then either `npm link`
+or invoke the CLI directly with `node ../dist/cli.js`.
 
-`--run` executes cells (needs the relevant interpreter, e.g. `python3`).
-The custom-handler example loads `xmd.config.ts` from the working directory.
+- **`basics.xmd`** — markdown, fenced divs/columns/callouts, raw HTML.
+- **`computation.xmd`** — python cells (echo/eval/output) + inline code. Use `--run`.
+- **`custom-handler/`** — a custom `{badge}` block defined in an `xmd.config.ts`.
+- **`sql/`** — a complete, self-contained **project**: its own `package.json`,
+  config, and a custom `{sql}` handler + SQLite adapter. Run it from its own folder
+  (`cd sql && npm install`). See `sql/README.md`.
+
+```bash
+xmd render basics.xmd
+xmd render computation.xmd --run
+cd custom-handler && xmd render doc.xmd
+```

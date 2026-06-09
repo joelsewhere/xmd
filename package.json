@@ -2,22 +2,47 @@
   "name": "@xmd/engine",
   "version": "0.1.0",
   "description": "Extensible engine for executable Markdown documents — parse, dispatch, execute, and render .xmd files.",
-  "keywords": ["markdown", "executable", "literate-programming", "quarto", "engine", "cli", "xmd"],
+  "keywords": [
+    "markdown",
+    "executable",
+    "literate-programming",
+    "quarto",
+    "engine",
+    "cli",
+    "xmd"
+  ],
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
-  "bin": { "xmd": "./dist/cli.js" },
-  "files": ["dist", "README.md", "LICENSE"],
-  "engines": { "node": ">=18" },
-  "repository": { "type": "git", "url": "git+https://github.com/REPLACE_ME/xmd.git" },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "xmd": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/REPLACE_ME/xmd.git"
+  },
   "scripts": {
     "build": "tsc",
     "prepack": "tsc",
     "test": "node --import tsx --test tests/*.test.ts",
     "bundle": "esbuild src/cli.ts --bundle --platform=node --format=esm --outfile=dist/xmd.mjs",
-    "build:binary": "bun build src/cli.ts --compile --outfile xmd"
+    "build:binary": "bun build src/cli.ts --compile --outfile xmd",
+    "prepare": "tsc"
   },
   "dependencies": {
     "jiti": "^2.7.0",

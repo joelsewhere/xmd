@@ -1,0 +1,15 @@
+{
+  "name": "xmd-sql-example",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A tiny xmd project: a {sql} block executed against SQLite via a custom handler + adapter.",
+  "scripts": {
+    "seed": "node seed.mjs",
+    "render": "xmd render doc.xmd --run"
+  },
+  "dependencies": {
+    "@xmd/engine": "file:../..",
+    "sql.js": "^1.13.0"
+  }
+}

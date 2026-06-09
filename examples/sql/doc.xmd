@@ -1,0 +1,17 @@
+---
+title: Querying SQLite
+---
+
+# Querying SQLite
+
+The block below is just a SQL query — its result is rendered as a table:
+
+```{sql}
+select name, signups from users order by signups desc;
+```
+
+An aggregate query:
+
+```{sql}
+select count(*) as users, sum(signups) as total_signups from users;
+```
