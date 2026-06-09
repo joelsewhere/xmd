@@ -48,25 +48,6 @@ but not executed.
 npm install        # installs dependencies and builds the project
 npm link           # puts `xmd` on your PATH
 
-# or install the packaged tarball globally
-npm install -g ./xmd-engine-0.1.0.tgz
-```
-
-Now `xmd render doc.xmd` works from any directory.
-
-**As a standalone binary** (no Node needed to run it; needs [bun](https://bun.sh) to build):
-
-```bash
-npm install && npm run build:binary   # compiles ./xmd into this folder
-mv xmd /usr/local/bin/xmd             # move it onto your PATH yourself
-```
-
-(`build:binary` only compiles the file — it doesn't install it anywhere.)
-
-**As a library** in another project: `npm install ./xmd-engine-0.1.0.tgz`.
-
-Once published to npm this all becomes `npm install @xmd/engine` (`-g` for the CLI).
-
 ## The `.xmd` document
 
 An `.xmd` file is Markdown plus a few additions.
