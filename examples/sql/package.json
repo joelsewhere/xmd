@@ -9,7 +9,7 @@
     "render": "xmd render doc.xmd --run"
   },
   "dependencies": {
-    "@xmd/engine": "file:../..",
+    "@xmd/engine": "file:xmd-engine-0.1.0.tgz",
     "sql.js": "^1.13.0"
   }
 }
