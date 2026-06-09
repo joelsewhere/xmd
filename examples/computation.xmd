@@ -1,0 +1,27 @@
+---
+title: Computation
+---
+
+# Computation
+
+A Python cell runs at build time; its output is baked in:
+
+```{python}
+print("2 + 2 =", 2 + 2)
+```
+
+Hide the source with `echo: false` — only the result shows:
+
+```{python}
+#| echo: false
+print("hidden source, visible output")
+```
+
+Show code without running it (`eval: false`):
+
+```{python}
+#| eval: false
+never_runs()
+```
+
+Inline code runs in a sentence: the answer is `{python} 6 * 7`.

@@ -1,0 +1,34 @@
+---
+title: Basics
+---
+
+# Basics
+
+Markdown works as you'd expect, with **emphasis** and `inline code`.
+
+:::callout-note
+Fenced divs become classed elements — this is a callout.
+:::
+
+Two columns side by side:
+
+::::columns
+:::column
+Left column.
+:::
+:::column
+Right column.
+:::
+::::
+
+Raw HTML passes straight through:
+
+```{html}
+<p class="note">I am raw HTML.</p>
+```
+
+An ordinary fenced code block is shown, not executed:
+
+```js
+const x = 1 + 1;
+```

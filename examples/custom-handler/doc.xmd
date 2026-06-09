@@ -1,0 +1,14 @@
+---
+title: Custom Handler
+---
+
+# Custom Handler
+
+The `{badge}` block below is provided by `xmd.config.ts`, not the engine:
+
+```{badge}
+#| kind: success
+shipped
+```
+
+Run from this directory: `xmd render doc.xmd`
